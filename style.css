@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+
+}
+
+#cards {
+  display: flex; 
+  gap: 10px;
+}
+
+#logo {
+  width: 100px;
+  
+}
+
+.actions {
+  width: 25px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#hero {
+  background: url("resources/hero-tesla.avif") center no-repeat ;
+  background-size: cover;
+  width: 100vw;
+  height: calc(100vh - 210px);
+
+  display: flex;
+  flex-direction: column;
+  color: white;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.card {
+  width: 1024px;
+  height: 580px;
+  background-size: cover ;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 10px;
+ 
+}
+
+#cards {
+  margin-top: 10px;
+  width: 100%;
+  overflow-x: scroll;
+  height: 580px;
+  gap: 10px;
+  border-radius: 10px;
+
+}
+
+#first {
+  background: url("resources/Homepage-Card-Model-3-Desktop-US_PR_MX.avif") center no-repeat ; 
+  background-size: cover;
+  color: white;
+  width: 200%;
+  height: 100%;
+  object-fit: cover;
+  
+}
+
+#second {
+  background: url("resources/Homepage-Vehicle-Card-Model-Y-Desktop-US-Snow.avif") center no-repeat;
+  background-size: cover;
+  color: white;
+   width: 200%;
+  height: 100%;
+  object-fit: cover;
+  
+}
+
+#third {
+  background: url("resources/Model-X-Hero-Desktop-US.avif") center no-repeat;
+  background-size: cover;
+  color: white;
+   width: 200%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#fourth {
+  background: url("resources/Model-S-Hero-Desktop-US-v2.avif") center no-repeat;
+  background-size: cover;
+  color: white;
+  
+}
+
+#fifth {
+  background: url("resources/Homepage-Card-Cybertruck-Desktop-US_PR_MX.avif") center no-repeat;
+  background-size: cover;
+  color: white;
+  
+}
+
+button.general {
+  width: 146px;
+  height: 46px;
+  background: white;
+  border: none;
+  padding: 15px 20px;
+  margin-bottom: 20px; 
+}
+
+button:nth-child(4) {
+  background: #3e6ae1;
+  color: white;
+
+}
+
+section h3 {
+  font-size: 50px;
+  text-decoration:underline;
+  color: white;
+
+}
+
+p, h3 {
+  margin: 0;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+p {
+  padding-bottom: 14px;
+  display: block;
+  text-align: left;
+  font-size: 12px;
+  line-height: 18px;
+}
